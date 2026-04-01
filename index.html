@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zen Tasks</title>
+    <meta name="description" content="A premium, aesthetic to-do application">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons (for beautiful icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h1>Zen Tasks</h1>
+            <p id="date-display"></p>
+        </header>
+
+        <section class="add-task-section">
+            <form id="add-task-form">
+                <input type="text" id="task-input" placeholder="What needs to be done?" autocomplete="off" required>
+                <button type="submit" class="add-btn">
+                    <i class="ph ph-plus"></i>
+                </button>
+            </form>
+        </section>
+
+        <section class="task-list-section">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+            
+            <ul id="task-list" class="task-list">
+                <!-- Tasks will be injected here via JS -->
+            </ul>
+            
+            <div class="list-footer">
+                <span id="items-left">0 items left</span>
+                <button id="clear-completed" class="clear-btn">Clear Completed</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
